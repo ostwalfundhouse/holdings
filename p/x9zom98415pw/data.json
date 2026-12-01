@@ -1,5 +1,5 @@
 {
-  "updatedOn": "30-Nov-2026",
+  "updatedOn": "01-Dec-2026",
   "unitsAsOn": "16-Oct-2026",
   "title": "Family portfolio",
   "investors": [
@@ -17,8 +17,8 @@
           "folio": "XXXX4298",
           "units": 29339.434,
           "invested": 1980000,
-          "nav": 65.9355,
-          "navDate": "27-Nov-2026"
+          "nav": 66.2977,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "102756",
@@ -31,8 +31,8 @@
           "folio": "XXXX4298",
           "units": 50.916,
           "invested": 20000,
-          "nav": 407.451,
-          "navDate": "27-Nov-2026"
+          "nav": 416.2714,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "102414",
@@ -45,8 +45,8 @@
           "folio": "XXXX4298",
           "units": 66.947,
           "invested": 25000,
-          "nav": 384.4514,
-          "navDate": "27-Nov-2026"
+          "nav": 390.0145,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "152053",
@@ -59,8 +59,8 @@
           "folio": "XXXX0081",
           "units": 1558.827,
           "invested": 25000,
-          "nav": 16.023,
-          "navDate": "27-Nov-2026"
+          "nav": 16.1873,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "147724",
@@ -87,8 +87,8 @@
           "folio": "XXXX6056",
           "units": 1720.528,
           "invested": 25000,
-          "nav": 14.0876,
-          "navDate": "27-Nov-2026"
+          "nav": 14.2268,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "150579",
@@ -101,8 +101,8 @@
           "folio": "XXXX6096",
           "units": 739.52,
           "invested": 25000,
-          "nav": 25.363,
-          "navDate": "27-Nov-2026"
+          "nav": 24.814,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "142383",
@@ -115,8 +115,8 @@
           "folio": "XXXX6096",
           "units": 1508.803,
           "invested": 50000,
-          "nav": 33.7488,
-          "navDate": "27-Nov-2026"
+          "nav": 34.1402,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "100177",
@@ -129,8 +129,8 @@
           "folio": "XXXX1894",
           "units": 85.791,
           "invested": 25000,
-          "nav": 280.8632,
-          "navDate": "27-Nov-2026"
+          "nav": 281.1884,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "SIF-11",
@@ -143,8 +143,8 @@
           "folio": "XXXX0085",
           "units": 181320.393,
           "invested": 2000000,
-          "nav": 11.0354,
-          "navDate": "27-Nov-2026"
+          "nav": 11.0645,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "SIF-122",
@@ -157,8 +157,8 @@
           "folio": "XXXX0085",
           "units": 90359.105,
           "invested": 1000000,
-          "nav": 10.7203,
-          "navDate": "27-Nov-2026"
+          "nav": 10.8238,
+          "navDate": "30-Nov-2026"
         }
       ]
     },
@@ -176,8 +176,8 @@
           "folio": "XXXX5407",
           "units": 35224.459,
           "invested": 2372000,
-          "nav": 65.9355,
-          "navDate": "27-Nov-2026"
+          "nav": 66.2977,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "102756",
@@ -190,8 +190,8 @@
           "folio": "XXXX5407",
           "units": 72.019,
           "invested": 28000,
-          "nav": 407.451,
-          "navDate": "27-Nov-2026"
+          "nav": 416.2714,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "SIF-7",
@@ -204,8 +204,8 @@
           "folio": "XXXX2974",
           "units": 76302.356,
           "invested": 1000000,
-          "nav": 12.7739,
-          "navDate": "27-Nov-2026"
+          "nav": 12.8424,
+          "navDate": "30-Nov-2026"
         },
         {
           "amfiCode": "SIF-11",
@@ -218,8 +218,8 @@
           "folio": "XXXX0894",
           "units": 181232.442,
           "invested": 2000000,
-          "nav": 11.0354,
-          "navDate": "27-Nov-2026"
+          "nav": 11.0645,
+          "navDate": "30-Nov-2026"
         }
       ]
     }
